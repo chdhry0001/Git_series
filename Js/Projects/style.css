@@ -1,0 +1,24 @@
+body {
+    text-align: center;
+    margin-top: 100px;
+    font-family: Arial;
+}
+
+.calculator {
+    display: inline-block;
+    padding: 10px;
+    border: 2px solid black;
+}
+
+input {
+    width: 160px;
+    height: 30px;
+    margin-bottom: 10px;
+    text-align: right;
+}
+
+button {
+    width: 35px;
+    height: 35px;
+    margin: 3px;
+}

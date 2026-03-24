@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <title>Document</title>
+</head>
+
+<body>
+    <h1>Task 4</h1>
+    <hr>
+    <button onclick="
+    count += 1;
+    document.getElementById('bag').innerText = 'your bag has ' + 
+    count +'Items';" style="
+    border:0px;
+    background-color: aquamarine;
+    border-radius: 10px;
+    padding: 5px 30 px;
+    ">Add to Bag</button>
+
+    <button onclick="
+    count -= 1;
+    document.getElementById('bag').innerText = 'your bag has ' + 
+    count +'Items';
+    " style="
+    border:0px;
+    background-color: rgb(69, 163, 89);
+    border-radius: 10px;
+    padding: 5px 30 px;
+
+    ">Move to Wishlist</button>
+
+    <button onclick="
+    count += 2;
+    document.getElementById('bag').innerText = 'your bag has ' + 
+    count +'Items';" style="
+    border:0px;
+    background-color: rgb(39, 34, 85);
+    border-radius: 10px;
+    padding: 5px 30 px;
+
+    ">Add 1+1 sale Item</button>
+    <h2 id="bag">Your Bag has 0 Items </h2>
+    <script>
+        let count = 0;
+    </script>
+
+</body>
+
+</html>
